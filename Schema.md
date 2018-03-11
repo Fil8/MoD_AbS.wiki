@@ -13,7 +13,7 @@
          * determines which parts of the velocity disk are behind the continuum emission (_rd_)
          * the part of the disk in front of the continuum emission but are not absorbed by the continuum (_dna_, these may be due to a high cutoff of _flux_cont_lim, or because the disk is bigger of the continuum image)
          * the part of the velocity disk that is absorbing the continuum emission (_da_)
-      * _da_ is used to compute the absorption spectrum (_as_)
+      * _da_ is used to compute the absorption spectrum: _as_ (one dimensional version of _da_)
       * _as_ is binned at the velocity resolution of the observed spectrum (_os_)
       * _rd_ and _dna_ NAN values (outside of the disk) are set to -999 for plotting
 5.  Normalize model spectrum (_as_) to peak of observed absorption
