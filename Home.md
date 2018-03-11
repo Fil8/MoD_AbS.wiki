@@ -1,0 +1,1 @@
+Some notes about MoD_AbS
