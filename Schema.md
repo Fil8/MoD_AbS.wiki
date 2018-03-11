@@ -1,4 +1,4 @@
-### Main schema of MoD_AbS 
+### MoD_AbS 
 1.  Read parameter file
     * Directories of: continuum image, observed spectrum (_os_), output folder
     * Parameters of the disk
