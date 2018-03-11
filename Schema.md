@@ -17,7 +17,10 @@
       * _as_ is binned at the velocity resolution of the observed spectrum (_os_)
       * _rd_ and _dna_ NAN values (outside of the disk) are set to -999 for plotting
 5.  Normalize model spectrum (_as_) to peak of observed absorption
-* Redo  1-5 if disk2 option is activated, add the two outputs (_as1_ + _as2_,  _da1_ + _da2_, _dna1_ + _dna2_, _rd1_ + _rd2_)
+* **_disk2 == True_**
+    * Redo 1-5 
+    * add the two outputs for total absorption line
+      * _as1_ + _as2_,  _da1_ + _da2_, _dna1_ + _dna2_, _rd1_ + _rd2_
 6.  Compute residuals (model - observed spectrum) + stats
     * **chi_res**
       * Determine residual spectrum _rs_ = _as_ - _os_ within the full-width-zero intensity of _os_
@@ -30,6 +33,10 @@
         * parameters of the model disk
         * FWHM, FW20, $\chi^2$ of the model absorption line
 8.  Plot 
-    * model observed, spectrum, residuals (_top panel_)
-    * disk (_bottom panel_): absorbed (_da_, bright color), front but not absorbed (_dna_, half transparent colors), rear (_rd_, transparent colors)
-      * disk is plotted in three panels: sky view [ra,dec] (_left panel_), top view [ra, z] (_central panel_), side view [dec, z] (_right panel_)
+    * **Plot figure**
+      * model observed, spectrum, residuals (_top panel_)
+      * disk (_bottom panel_): absorbed (_da_, bright color), front but not absorbed (_dna_, half transparent colors), rear (_rd_, transparent colors)
+        * disk is plotted in three panels
+          * sky view [ra,dec] (_left panel_)
+          * top view [ra, z] (_central panel_)
+          * side view [dec, z] (_right panel_)
