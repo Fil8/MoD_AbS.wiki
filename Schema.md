@@ -17,7 +17,7 @@
       * _as_ is binned at the velocity resolution of the observed spectrum (_os_)
       * _rd_ and _dna_ NAN values (outside of the disk) are set to -999 for plotting
 5.  Normalize model spectrum (_as_) to peak of observed absorption
-* **_disk2 == True_**
+* **_disk_2 == True_**
     * Redo 1-5 
     * add the two outputs for total absorption line
       * _as1_ + _as2_,  _da1_ + _da2_, _dna1_ + _dna2_, _rd1_ + _rd2_
